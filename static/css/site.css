@@ -446,6 +446,15 @@ main { overflow-x: clip; }
   border-radius: 12px;
   background: linear-gradient(90deg, rgb(36 86 212 / 10%), rgb(22 133 114 / 6%) 70%, transparent);
 }
+.diagnosis-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  margin-top: 14px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.diagnosis-links a { color: var(--blue); }
 
 /* Method points */
 .method-points { gap: 20px; margin-top: 28px; }
